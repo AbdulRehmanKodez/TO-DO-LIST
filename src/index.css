@@ -1,0 +1,9 @@
+@import "tailwindcss";
+body,html{
+    color: white;
+    font-family:'Heavitas';
+}
+@font-face {
+  font-family: 'Heavitas';
+  src: url('/things/t.otf') format('truetype');
+}
